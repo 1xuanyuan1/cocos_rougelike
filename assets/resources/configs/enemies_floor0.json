@@ -1,0 +1,112 @@
+[
+    {
+        "id": "ink_puppet",
+        "name": "墨傀儡",
+        "tier": "normal",
+        "element": "water",
+        "baseHp": 30,
+        "baseAtk": 8,
+        "baseDef": 4,
+        "baseSpd": 6,
+        "hpGrowth": 5,
+        "atkGrowth": 1.5,
+        "defGrowth": 0.8,
+        "critRate": 0.05,
+        "critDmg": 1.5,
+        "dodgeRate": 0.0,
+        "skills": ["puppet_strike"],
+        "aiPattern": {
+            "type": "sequence",
+            "sequence": [
+                { "type": "attack", "skillId": "puppet_strike", "damageMultiplier": 1.0 },
+                { "type": "attack", "skillId": "puppet_strike", "damageMultiplier": 1.0 }
+            ]
+        },
+        "expReward": 5,
+        "goldReward": 8,
+        "description": "由残留墨气凝聚而成的无意识傀儡，动作迟缓但力量不俗。"
+    },
+    {
+        "id": "ghost_archer",
+        "name": "阴魂射手",
+        "tier": "normal",
+        "element": "wood",
+        "baseHp": 22,
+        "baseAtk": 10,
+        "baseDef": 2,
+        "baseSpd": 10,
+        "hpGrowth": 3,
+        "atkGrowth": 2,
+        "defGrowth": 0.5,
+        "critRate": 0.1,
+        "critDmg": 1.8,
+        "dodgeRate": 0.1,
+        "skills": ["ghost_arrow"],
+        "aiPattern": {
+            "type": "sequence",
+            "sequence": [
+                { "type": "attack", "skillId": "ghost_arrow", "damageMultiplier": 1.2 },
+                { "type": "attack", "skillId": "ghost_arrow", "damageMultiplier": 1.2 },
+                { "type": "defend" }
+            ]
+        },
+        "expReward": 6,
+        "goldReward": 10,
+        "description": "飘荡于幽冥裂隙的亡灵弓手，擅长远距离精准射击。"
+    },
+    {
+        "id": "talisman_mage",
+        "name": "纸符术士",
+        "tier": "normal",
+        "element": "fire",
+        "baseHp": 20,
+        "baseAtk": 12,
+        "baseDef": 3,
+        "baseSpd": 8,
+        "hpGrowth": 3,
+        "atkGrowth": 2.5,
+        "defGrowth": 0.5,
+        "critRate": 0.08,
+        "critDmg": 1.6,
+        "dodgeRate": 0.05,
+        "skills": ["flame_talisman", "self_ward"],
+        "aiPattern": {
+            "type": "sequence",
+            "sequence": [
+                { "type": "buff_self", "skillId": "self_ward" },
+                { "type": "attack", "skillId": "flame_talisman", "damageMultiplier": 1.5 },
+                { "type": "attack", "skillId": "flame_talisman", "damageMultiplier": 1.5 }
+            ]
+        },
+        "expReward": 7,
+        "goldReward": 12,
+        "description": "操控符纸的邪修术士，先给自身施加护盾再发动猛烈火攻。"
+    },
+    {
+        "id": "stone_gargoyle",
+        "name": "石像鬼",
+        "tier": "normal",
+        "element": "earth",
+        "baseHp": 45,
+        "baseAtk": 6,
+        "baseDef": 8,
+        "baseSpd": 4,
+        "hpGrowth": 8,
+        "atkGrowth": 1,
+        "defGrowth": 1.5,
+        "critRate": 0.03,
+        "critDmg": 1.5,
+        "dodgeRate": 0.0,
+        "skills": ["stone_slam"],
+        "aiPattern": {
+            "type": "sequence",
+            "sequence": [
+                { "type": "defend" },
+                { "type": "attack", "skillId": "stone_slam", "damageMultiplier": 1.8 }
+            ]
+        },
+        "expReward": 8,
+        "goldReward": 15,
+        "description": "由古老石碑催化的守卫，防御力极高，攻击缓慢但威力巨大。"
+    }
+]

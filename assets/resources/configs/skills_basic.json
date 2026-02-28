@@ -1,0 +1,164 @@
+[
+    {
+        "id": "ink_slash",
+        "name": "泼墨斩",
+        "description": "以墨气凝聚于剑锋，对单个敌人造成 130% ATK 伤害。若目标带有「墨染」标记，额外造成 30% 伤害。",
+        "type": "attack",
+        "element": "water",
+        "targetType": "single_enemy",
+        "resourceCost": 15,
+        "cooldown": 0,
+        "levels": [
+            {
+                "level": 1,
+                "effects": [
+                    {
+                        "effectId": "damage",
+                        "params": { "multiplier": 1.3, "bonusIfMarked": 0.3, "markId": "ink_mark" }
+                    }
+                ]
+            },
+            {
+                "level": 2,
+                "effects": [
+                    {
+                        "effectId": "damage",
+                        "params": { "multiplier": 1.5, "bonusIfMarked": 0.35, "markId": "ink_mark" }
+                    }
+                ],
+                "upgradeDesc": "倍率提升至 150%，标记额外伤害提升至 35%"
+            }
+        ],
+        "icon": "skills/ink_slash"
+    },
+    {
+        "id": "ink_splash",
+        "name": "墨染",
+        "description": "以墨水泼洒敌人，造成 80% ATK 伤害并施加「墨染」标记（持续 3 回合）。被标记的目标受到泼墨斩额外伤害。",
+        "type": "debuff",
+        "element": "water",
+        "targetType": "single_enemy",
+        "resourceCost": 10,
+        "cooldown": 2,
+        "levels": [
+            {
+                "level": 1,
+                "effects": [
+                    {
+                        "effectId": "damage",
+                        "params": { "multiplier": 0.8 }
+                    },
+                    {
+                        "effectId": "apply_buff",
+                        "params": { "buffId": "ink_mark", "duration": 3 }
+                    }
+                ]
+            },
+            {
+                "level": 2,
+                "effects": [
+                    {
+                        "effectId": "damage",
+                        "params": { "multiplier": 1.0 }
+                    },
+                    {
+                        "effectId": "apply_buff",
+                        "params": { "buffId": "ink_mark", "duration": 4 }
+                    }
+                ],
+                "upgradeDesc": "倍率提升至 100%，标记持续 4 回合"
+            }
+        ],
+        "icon": "skills/ink_splash"
+    },
+    {
+        "id": "puppet_strike",
+        "name": "傀儡击",
+        "description": "墨傀儡的基础攻击，对单个目标造成 100% ATK 伤害。",
+        "type": "attack",
+        "element": "water",
+        "targetType": "single_enemy",
+        "resourceCost": 0,
+        "cooldown": 0,
+        "levels": [
+            {
+                "level": 1,
+                "effects": [
+                    { "effectId": "damage", "params": { "multiplier": 1.0 } }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "ghost_arrow",
+        "name": "幽魂箭",
+        "description": "阴魂射手发射幽冥之箭，造成 120% ATK 伤害。",
+        "type": "attack",
+        "element": "wood",
+        "targetType": "single_enemy",
+        "resourceCost": 0,
+        "cooldown": 0,
+        "levels": [
+            {
+                "level": 1,
+                "effects": [
+                    { "effectId": "damage", "params": { "multiplier": 1.2 } }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "flame_talisman",
+        "name": "焰符",
+        "description": "纸符术士引爆火符，造成 150% ATK 伤害。",
+        "type": "attack",
+        "element": "fire",
+        "targetType": "single_enemy",
+        "resourceCost": 0,
+        "cooldown": 0,
+        "levels": [
+            {
+                "level": 1,
+                "effects": [
+                    { "effectId": "damage", "params": { "multiplier": 1.5 } }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "self_ward",
+        "name": "护身符",
+        "description": "纸符术士给自己施加护盾，吸收 10 点伤害。",
+        "type": "buff",
+        "element": "none",
+        "targetType": "self",
+        "resourceCost": 0,
+        "cooldown": 3,
+        "levels": [
+            {
+                "level": 1,
+                "effects": [
+                    { "effectId": "shield", "params": { "value": 10 } }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "stone_slam",
+        "name": "巨石碾压",
+        "description": "石像鬼以沉重身躯碾压，造成 180% ATK 伤害。",
+        "type": "attack",
+        "element": "earth",
+        "targetType": "single_enemy",
+        "resourceCost": 0,
+        "cooldown": 1,
+        "levels": [
+            {
+                "level": 1,
+                "effects": [
+                    { "effectId": "damage", "params": { "multiplier": 1.8 } }
+                ]
+            }
+        ]
+    }
+]

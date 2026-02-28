@@ -1,0 +1,39 @@
+[
+    {
+        "id": "ink_mark",
+        "name": "墨染",
+        "description": "被墨水浸染的目标，受到泼墨斩时承受额外伤害。",
+        "type": "mark",
+        "stackPolicy": "refresh",
+        "maxStacks": 1,
+        "duration": 3,
+        "value": 0,
+        "isDebuff": true,
+        "icon": "buffs/ink_mark"
+    },
+    {
+        "id": "atk_up",
+        "name": "攻击强化",
+        "description": "攻击力提升 20%。",
+        "type": "stat_modifier",
+        "stackPolicy": "refresh",
+        "maxStacks": 1,
+        "duration": 3,
+        "value": 0.2,
+        "affectedStat": "atk",
+        "isDebuff": false,
+        "icon": "buffs/atk_up"
+    },
+    {
+        "id": "poison",
+        "name": "中毒",
+        "description": "每回合结束时受到 5 点伤害。",
+        "type": "dot",
+        "stackPolicy": "stack",
+        "maxStacks": 5,
+        "duration": 3,
+        "value": 5,
+        "isDebuff": true,
+        "icon": "buffs/poison"
+    }
+]
